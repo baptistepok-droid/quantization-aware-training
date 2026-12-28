@@ -1,0 +1,5 @@
+torch>=2.5,<2.15
+torchvision>=0.20,<0.30
+numpy>=1.26,<3
+matplotlib>=3.8,<4
+ipykernel>=6
